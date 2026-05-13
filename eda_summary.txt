@@ -1,0 +1,6 @@
+Orders: 10000
+Customers: 1983
+Total Revenue: 8470668.97
+Total Profit: 2742050.68
+AOV: 847.07
+Revenue per Customer: 4271.64
