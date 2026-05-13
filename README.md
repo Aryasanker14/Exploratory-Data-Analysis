@@ -12,7 +12,9 @@ We explore trends, patterns, anomalies, and data quality issues.
 
 ## How to run
 ```bash
-pip install -r ../requirements.txt
+pip install numpy
+pip install pandas
+pip install numpymatplotlib
 python eda_retail.py
 ```
 
